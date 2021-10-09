@@ -1,4 +1,4 @@
-name: Bug Report
+name: Bug report
 description: For issues with running openpilot on your comma device
 labels: ["bug"]
 body:
